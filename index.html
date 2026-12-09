@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Billy Sean TJ — Interactive Portfolio</title>
+  <meta name="description" content="Interactive radial portfolio of Billy Sean TJ — Senior Data Analyst (Marketing &amp; Growth Analytics).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Full-Screen Constellation Stage (No Headers) -->
+  <main class="stage" id="stage" aria-label="Interactive career constellation">
+    <!-- Zoomable & Pannable World -->
+    <div class="constellation-world" id="world">
+      <!-- Concentric Orbital Rings & Connector Lines -->
+      <svg class="constellation-lines" id="lines-svg" aria-hidden="true"></svg>
+
+      <!-- Center Avatar Node -->
+      <button
+        type="button"
+        class="node-center"
+        id="center-node"
+        aria-label="Billy Sean TJ — Senior Data Analyst. Click for bio and CV download"
+      >
+        <span class="center-ring-glow" aria-hidden="true"></span>
+        <img src="assets/avatar.png" alt="Billy Sean TJ mascot avatar" class="center-avatar" draggable="false">
+        <span class="center-label">
+          <strong>Billy Sean TJ</strong>
+          <span>Senior Data Analyst</span>
+        </span>
+      </button>
+
+      <!-- Category & Detail Dots (populated by JS) -->
+      <div class="nodes-layer" id="nodes-layer"></div>
+    </div>
+
+    <!-- Subtle Bottom-Left Controls (No Header) -->
+    <div class="floating-controls">
+      <button type="button" class="pill-btn hidden" id="btn-reset">
+        &larr; Reset View
+      </button>
+      <a href="Billy-Sean-TJ-CV.pdf" download="Billy-Sean-TJ-CV.pdf" class="pill-btn pill-btn-accent">
+        ⬇ Download CV
+      </a>
+    </div>
+
+    <!-- Right-Side Detail Card Popup -->
+    <aside class="detail-card" id="detail-card" aria-hidden="true" aria-labelledby="card-title">
+      <div class="card-header">
+        <span class="card-badge" id="card-badge">WORKPLACE</span>
+        <button type="button" class="card-close" id="card-close" aria-label="Close card and zoom out">&times;</button>
+      </div>
+      <h1 class="card-title" id="card-title">Mindvalley</h1>
+      <p class="card-subtitle" id="card-subtitle"></p>
+      <p class="card-body" id="card-body"></p>
+      <ul class="card-bullets" id="card-bullets"></ul>
+      <div class="card-tags" id="card-tags"></div>
+      <div class="card-actions" id="card-actions"></div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
