@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — Billy Sean TJ Portfolio</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="brand">
+          <img src="assets/avatar.png" alt="" width="32" height="32">
+          <div>
+            <strong>Portfolio Admin</strong>
+            <span>content.json CMS</span>
+          </div>
+        </div>
+        <a href="index.html" class="btn btn-ghost btn-sm">&larr; View Site</a>
+      </div>
+
+      <nav class="node-tree" id="node-tree" aria-label="Portfolio sections"></nav>
+
+      <div class="sidebar-footer">
+        <button type="button" class="btn btn-secondary btn-block" id="btn-download">
+          ⬇ Download content.json
+        </button>
+        <label class="btn btn-ghost btn-block file-label">
+          ⬆ Import content.json
+          <input type="file" id="file-import" accept="application/json" hidden>
+        </label>
+      </div>
+    </aside>
+
+    <!-- Main Editor + Publish Area -->
+    <main class="editor-main">
+      <!-- GitHub Publish Bar -->
+      <section class="publish-card" aria-label="Publish to GitHub Pages">
+        <div class="publish-header">
+          <div>
+            <h2>Publish Directly to GitHub Pages</h2>
+            <p class="muted">Commits <code>content.json</code> straight to your repo via the GitHub API. Token stays only in your browser.</p>
+          </div>
+          <button type="button" class="btn btn-primary" id="btn-publish">
+            🚀 Publish to GitHub
+          </button>
+        </div>
+
+        <div class="publish-grid">
+          <div class="field">
+            <label for="gh-owner">GitHub Username</label>
+            <input id="gh-owner" type="text" value="billysean" autocomplete="username">
+          </div>
+          <div class="field">
+            <label for="gh-repo">Repository</label>
+            <input id="gh-repo" type="text" value="billysean.github.io">
+          </div>
+          <div class="field">
+            <label for="gh-branch">Branch</label>
+            <input id="gh-branch" type="text" value="main">
+          </div>
+          <div class="field field-token">
+            <label for="gh-token">Fine-Grained GitHub Token</label>
+            <div class="token-row">
+              <input id="gh-token" type="password" placeholder="github_pat_..." autocomplete="off">
+              <button type="button" class="btn btn-ghost btn-sm" id="btn-clear-token">Clear</button>
+            </div>
+          </div>
+          <div class="field field-commit">
+            <label for="gh-message">Commit Message</label>
+            <input id="gh-message" type="text" value="Update portfolio content via admin">
+          </div>
+        </div>
+
+        <div class="status-banner hidden" id="publish-status" role="status" aria-live="polite"></div>
+
+        <details class="token-help">
+          <summary>How to create a safe, repo-only GitHub token (1 minute)</summary>
+          <ol>
+            <li>Go to <strong>GitHub &rarr; Settings &rarr; Developer settings &rarr; Personal access tokens &rarr; Fine-grained tokens</strong>.</li>
+            <li>Click <strong>Generate new token</strong>, select <strong>Only select repositories</strong> &rarr; pick <code>billysean.github.io</code>.</li>
+            <li>Under <strong>Repository permissions</strong>, set <strong>Contents</strong> to <strong>Read and write</strong>.</li>
+            <li>Generate the token and paste it above. It is stored only in your browser's <code>localStorage</code> and never committed to git.</li>
+          </ol>
+        </details>
+      </section>
+
+      <!-- Active Node Form -->
+      <section class="editor-card" aria-label="Edit selected node">
+        <div class="editor-card-header">
+          <div>
+            <span class="pill" id="editor-kind">PROFILE</span>
+            <h1 id="editor-heading">Billy Sean TJ</h1>
+          </div>
+          <button type="button" class="btn btn-danger btn-sm hidden" id="btn-delete-node">
+            Delete Dot
+          </button>
+        </div>
+
+        <form id="node-form" class="node-form">
+          <div class="form-row-3" id="orbit-fields">
+            <div class="field">
+              <label for="f-label">Dot Label</label>
+              <input id="f-label" type="text" placeholder="e.g. Mindvalley">
+            </div>
+            <div class="field">
+              <label for="f-sub">Sub-label</label>
+              <input id="f-sub" type="text" placeholder="e.g. 2023–2026">
+            </div>
+            <div class="field">
+              <label for="f-icon">Icon (Emoji)</label>
+              <input id="f-icon" type="text" placeholder="e.g. 🎓">
+            </div>
+          </div>
+
+          <div class="form-row-2" id="geometry-fields">
+            <div class="field" id="color-field">
+              <label for="f-color">Accent Color</label>
+              <input id="f-color" type="color" value="#3b82f6">
+            </div>
+            <div class="field" id="angle-field">
+              <label for="f-angle" id="f-angle-label">Angle (degrees)</label>
+              <input id="f-angle" type="number" step="1">
+            </div>
+          </div>
+
+          <hr class="divider">
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="f-badge">Card Badge</label>
+              <input id="f-badge" type="text" placeholder="e.g. WORKPLACE • APR 2023 – DEC 2026">
+            </div>
+            <div class="field">
+              <label for="f-title">Card Title</label>
+              <input id="f-title" type="text" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-subtitle">Card Subtitle</label>
+            <input id="f-subtitle" type="text" placeholder="Role, location, or tagline">
+          </div>
+
+          <div class="field">
+            <label for="f-body">Description</label>
+            <textarea id="f-body" rows="4" placeholder="Brief explanation shown in the card"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="f-bullets">Bullet Points <span class="muted">(one per line)</span></label>
+            <textarea id="f-bullets" rows="4" placeholder="Each line becomes a bullet item"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="f-tags">Tags <span class="muted">(comma-separated)</span></label>
+            <input id="f-tags" type="text" placeholder="BigQuery, GA4, Customer 360">
+          </div>
+
+          <div class="field">
+            <div class="links-header">
+              <label>Action Links</label>
+              <button type="button" class="btn btn-ghost btn-sm" id="btn-add-link">+ Add Link</button>
+            </div>
+            <div id="links-list" class="links-list"></div>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

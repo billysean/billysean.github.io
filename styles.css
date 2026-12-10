@@ -212,7 +212,29 @@ body {
   font-weight: 600;
   padding: 6px;
   z-index: 7;
-  gap: 1px;
+  gap: 2px;
+}
+
+.constellation-node.is-ellipse {
+  width: 118px;
+  height: 74px;
+  border-radius: 999px;
+  padding: 8px 14px;
+}
+
+.node-logo {
+  display: block;
+  max-width: 74%;
+  max-height: 36px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.is-ellipse .node-logo {
+  max-width: 86%;
+  max-height: 28px;
 }
 
 .node-icon {

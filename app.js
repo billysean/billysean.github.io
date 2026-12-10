@@ -4,337 +4,8 @@
   const RING_1_RADIUS = 195;
   const RING_2_RADIUS = 355;
 
-  const CENTER_DATA = {
-    id: 'center',
-    x: 0,
-    y: 0,
-    color: '#8b5cf6',
-    badge: 'PROFILE',
-    title: 'Billy Sean TJ',
-    subtitle: 'Senior Data Analyst – Marketing & Growth Analytics',
-    body:
-      'Marketing and growth data analyst with 8 years of experience turning large-scale customer and behavioural data into decisions. I build KPI frameworks, dashboards and QA processes on SQL and BigQuery, trace metric changes back to their root causes, and use AI-assisted workflows to speed up analysis and QA.',
-    bullets: [
-      'Location: Subang Jaya, Malaysia',
-      'Education: Bachelor of Computer Science — BINUS International, BINUS University (2017)',
-      'Certification: Google Analytics Certification'
-    ],
-    tags: ['8 Years Experience', 'SQL & BigQuery', 'GA4 & GTM', 'Customer 360', 'AI & MCP'],
-    links: [
-      { label: '⬇ Download CV (PDF)', href: 'Billy-Sean-TJ-CV.pdf', download: 'Billy-Sean-TJ-CV.pdf', primary: true },
-      { label: 'LinkedIn ↗', href: 'https://linkedin.com/in/billy-sean-tj-718363121', external: true },
-      { label: 'Email Me', href: 'mailto:billysean.tj@gmail.com', external: false }
-    ]
-  };
-
-  const CATEGORIES = [
-    {
-      id: 'workplace',
-      label: 'Workplace',
-      icon: '💼',
-      sub: '4 Companies',
-      angleDeg: -32,
-      color: '#3b82f6',
-      badge: 'WORKPLACE • 2017 – 2026',
-      title: 'Workplace Experience',
-      subtitle: '8 Years Across Agency, CDP, F&B Tech & EdTech',
-      body:
-        'From leading agency IT & analytics deliverables in Indonesia to architecting global marketing measurement, Customer 360, and AI-powered QA workflows at Mindvalley.',
-      bullets: [
-        'Mindvalley (2023–2026): +20% ROAS, -40% event volume, -80% QA time via AI & MCP servers',
-        'Jiwa Group (2022–2023): Mobile GA4/Firebase tracking & NestJS/RabbitMQ microservices',
-        'Treasure Data (2021–2022): CDP integrations with Google Analytics & Meta Business Manager',
-        'iProspect Valuklik / Dentsu (2017–2020): Lead Developer for Toyota Astra & Traveloka'
-      ],
-      tags: ['Mindvalley', 'Janji Jiwa', 'Treasure Data', 'Dentsu / iProspect'],
-      links: [
-        { label: '⬇ Download Full CV', href: 'Billy-Sean-TJ-CV.pdf', download: 'Billy-Sean-TJ-CV.pdf', primary: true }
-      ],
-      children: [
-        {
-          id: 'mindvalley',
-          label: 'Mindvalley',
-          icon: '🎓',
-          sub: '2023–2026',
-          offsetDeg: -26,
-          badge: 'WORKPLACE • APR 2023 – DEC 2026',
-          title: 'Mindvalley',
-          subtitle: 'Senior Marketing Data & AI Operations • Remote',
-          body:
-            'Rebuilt conversion tracking, Customer 360, GDPR/CCPA governance, and AI-powered QA automation across Marketing, Advertising, Engineering, and Data teams.',
-          bullets: [
-            'Rebuilt conversion tracking contributing to ~20% ROAS growth and 100% consent-signal reliability.',
-            'Reduced tracked event volume by 40% (125M to 75M events/month) by fixing taxonomy at the source.',
-            'Built Customer 360 & consent management from zero to full coverage.',
-            'Developed AI-powered workflows & custom MCP servers, cutting QA & deploy time by ~80%.'
-          ],
-          tags: ['BigQuery', 'GA4', 'GTM Server-Side', 'Segment', 'Customer 360', 'Custom MCP Servers'],
-          links: [
-            { label: 'Open Mindvalley Quest ↗', href: 'https://billysean.github.io/bsean-mv', external: false, primary: true }
-          ]
-        },
-        {
-          id: 'jiwa',
-          label: 'Janji Jiwa',
-          icon: '☕',
-          sub: '2022–2023',
-          offsetDeg: -6,
-          badge: 'WORKPLACE • MAY 2022 – MAY 2023',
-          title: 'Jiwa Group (Janji Jiwa)',
-          subtitle: 'Senior Backend Developer • Indonesia (Hybrid)',
-          body:
-            'Bridged mobile product analytics and backend engineering for consumer F&B applications.',
-          bullets: [
-            'Implemented GA4 and Firebase Analytics for consumer mobile apps, capturing customer journeys.',
-            'Wrote analytics implementation guides and integrated tracking with the app team.',
-            'Trained teams on campaign analytics and built backend microservices with NestJS and RabbitMQ.'
-          ],
-          tags: ['GA4', 'Firebase Analytics', 'NestJS', 'RabbitMQ', 'Tracking Plans'],
-          links: []
-        },
-        {
-          id: 'treasure-data',
-          label: 'Treasure Data',
-          icon: '💎',
-          sub: '2021–2022',
-          offsetDeg: 14,
-          badge: 'WORKPLACE • APR 2021 – OCT 2022',
-          title: 'Treasure Data',
-          subtitle: 'Sales Representative (Contract) • Indonesia',
-          body:
-            'Delivered enterprise Customer Data Platform (CDP) integrations and technical pre-sales across Indonesia.',
-          bullets: [
-            'Integrated Treasure Data CDP data with Google Analytics and Meta Business Manager for client use cases.',
-            'Provided technical support to existing clients and presented CDP solutions to prospective clients.'
-          ],
-          tags: ['Treasure Data CDP', 'Google Analytics', 'Meta Business Manager', 'Client Advisory'],
-          links: []
-        },
-        {
-          id: 'dentsu',
-          label: 'Dentsu / iProspect',
-          icon: '🏢',
-          sub: '2017–2020',
-          offsetDeg: 34,
-          badge: 'WORKPLACE • OCT 2017 – MAY 2020',
-          title: 'iProspect Valuklik (Dentsu Aegis Network)',
-          subtitle: 'Lead Developer • Indonesia',
-          body:
-            'Led IT deliverables, infrastructure, and cross-company analytics collaborations for major enterprise clients.',
-          bullets: [
-            'Led IT deliverables & technical decisions for clients including Toyota Astra as Project Lead Developer.',
-            'Coordinated an analytics collaboration between Traveloka, Google, and Treasure Data.',
-            'Spoke at Google Indonesia (2019); won Best Analytics 2018 & Most On Time 2018 agency awards.'
-          ],
-          tags: ['Google Analytics', 'Treasure Data', 'Automated Reporting', 'Google ID Speaker 2019'],
-          links: []
-        }
-      ]
-    },
-    {
-      id: 'skills',
-      label: 'Skills',
-      icon: '🛠️',
-      sub: '5 Core Areas',
-      angleDeg: 88,
-      color: '#a855f7',
-      badge: 'SKILLS • TECH LOADOUT',
-      title: 'Core Skills & Stack',
-      subtitle: 'Analytics, Tracking Infrastructure, CDP, Governance & AI',
-      body:
-        'Full-stack marketing & growth data capabilities spanning SQL/BigQuery modeling, server-side collection, Customer 360 activation, and AI-assisted QA.',
-      bullets: [
-        'Analytics & Reporting: SQL, BigQuery, GCP, KPI frameworks, customer journey analytics',
-        'Marketing & Product: GA4, Firebase, Mixpanel, Amplitude, event taxonomy, measurement QA',
-        'Data Collection & CDP: GTM, server-side tracking, Segment, Hightouch, Treasure Data, Braze',
-        'Governance & AI: GDPR, CCPA, Python, NestJS, AI-powered workflows, custom MCP servers'
-      ],
-      tags: ['SQL', 'BigQuery', 'GA4', 'GTM', 'Segment', 'Customer 360', 'Python', 'MCP'],
-      links: [
-        { label: '⬇ Download Full CV', href: 'Billy-Sean-TJ-CV.pdf', download: 'Billy-Sean-TJ-CV.pdf', primary: true }
-      ],
-      children: [
-        {
-          id: 'skills-analytics',
-          label: 'Analytics & BI',
-          icon: '📊',
-          sub: 'SQL • BQ',
-          offsetDeg: -36,
-          badge: 'SKILLS • ANALYTICS & REPORTING',
-          title: 'Analytics & Reporting',
-          subtitle: 'Turning Behavioural Data into Decisions',
-          body:
-            'Designing KPI frameworks, consolidated stakeholder dashboards, and root-cause analyses on large-scale datasets.',
-          bullets: [
-            'SQL, BigQuery, and Google Cloud Platform (GCP)',
-            'KPI & metric frameworks, statistical data analysis, and data quality',
-            'Customer journey analytics and multi-touchpoint dashboards'
-          ],
-          tags: ['SQL', 'BigQuery', 'GCP', 'KPI Frameworks', 'Data Visualisation'],
-          links: []
-        },
-        {
-          id: 'skills-marketing',
-          label: 'Marketing & Product',
-          icon: '🎯',
-          sub: 'GA4 • QA',
-          offsetDeg: -18,
-          badge: 'SKILLS • MARKETING & PRODUCT ANALYTICS',
-          title: 'Marketing & Product Analytics',
-          subtitle: 'Conversion Tracking & Event Taxonomy',
-          body:
-            'End-to-end measurement design, tracking plans, and rigorous QA across web and mobile.',
-          bullets: [
-            'Google Analytics 4 (Certified), Firebase Analytics, Mixpanel, Amplitude',
-            'Conversion tracking, standardised event taxonomy, and tracking plans',
-            'Measurement QA processes to catch tracking regressions at the source'
-          ],
-          tags: ['GA4', 'Firebase', 'Mixpanel', 'Amplitude', 'Measurement QA'],
-          links: []
-        },
-        {
-          id: 'skills-cdp',
-          label: 'Data & CDP',
-          icon: '🔄',
-          sub: 'GTM • C360',
-          offsetDeg: 0,
-          badge: 'SKILLS • DATA COLLECTION & CUSTOMER DATA',
-          title: 'Data Collection & Customer Data',
-          subtitle: 'Server-Side & Customer 360 Pipelines',
-          body:
-            'Low-latency server-side tracking and unified customer profile activation across ad & lifecycle tools.',
-          bullets: [
-            'Google Tag Manager (web & custom server-side tracking)',
-            'Segment, Hightouch, Treasure Data CDP, Braze, Meta Business Manager',
-            'Customer 360 unification and consent management'
-          ],
-          tags: ['GTM Server-Side', 'Segment', 'Hightouch', 'Treasure Data', 'Braze', 'Customer 360'],
-          links: []
-        },
-        {
-          id: 'skills-governance',
-          label: 'Governance',
-          icon: '🛡️',
-          sub: 'GDPR • Docs',
-          offsetDeg: 18,
-          badge: 'SKILLS • GOVERNANCE & ENABLEMENT',
-          title: 'Governance & Enablement',
-          subtitle: 'Compliant Data Flows & Cross-Team Clarity',
-          body:
-            'Aligning legal, marketing, and engineering teams around privacy-compliant tracking and clear documentation.',
-          bullets: [
-            'GDPR- and CCPA-aligned data governance and 100% consent-signal reliability',
-            'Technical documentation and standardised cross-team Jira workflows (-50% cycle time)',
-            'Stakeholder training on analytics and campaign measurement'
-          ],
-          tags: ['GDPR', 'CCPA', 'Data Governance', 'Documentation', 'Stakeholder Training'],
-          links: []
-        },
-        {
-          id: 'skills-ai',
-          label: 'AI & Code',
-          icon: '🤖',
-          sub: 'Python • MCP',
-          offsetDeg: 36,
-          badge: 'SKILLS • SUPPORTING & AI WORKFLOWS',
-          title: 'AI & Engineering',
-          subtitle: 'Automating QA, Implementation & Deployment',
-          body:
-            'Using code and custom AI tooling to eliminate repetitive tracking QA and accelerate engineering delivery.',
-          bullets: [
-            'Custom MCP servers and AI-powered workflows (-80% QA & deploy time)',
-            'Python for data & automation scripts',
-            'NestJS & RabbitMQ backend microservices experience'
-          ],
-          tags: ['AI Workflows', 'Custom MCP Servers', 'Python', 'NestJS', 'RabbitMQ'],
-          links: []
-        }
-      ]
-    },
-    {
-      id: 'principles',
-      label: 'Principles',
-      icon: '🧭',
-      sub: '4 Beliefs',
-      angleDeg: -165,
-      color: '#f59e0b',
-      badge: 'PRINCIPLES • HOW I LIVE & WORK',
-      title: 'Core Principles',
-      subtitle: 'What Grounds My Character & Work',
-      body:
-        'Strong execution starts with strong character — keeping faith at the center, valuing everyone’s time, learning fast through iteration, and always being there to help.',
-      bullets: [
-        'God is My Priority — trust, integrity, and humility in all things',
-        'Time is Valuable — punctuality, responsiveness, and respect for deadlines',
-        'Learn, Fix, Improve — fast validated iterations over waiting for perfection',
-        'Be There for Others — approachable support because we grow faster together'
-      ],
-      tags: ['Faith', 'Respect', 'Iteration', 'Helpfulness'],
-      links: [],
-      children: [
-        {
-          id: 'principle-god',
-          label: 'God Priority',
-          sub: 'Faith First',
-          icon: '✝️',
-          offsetDeg: -24,
-          badge: 'PRINCIPLE 1 • FAITH & INTEGRITY',
-          title: 'God is My Priority',
-          subtitle: 'Trust, Humility & Purpose',
-          body:
-            'I bring my faith into every aspect of my life, including my work. I recognise that I am far from perfect and only human, but I trust that God is greater than my limitations. I strive to work with integrity, humility, and purpose.',
-          bullets: [],
-          tags: ['Faith', 'Humility', 'Integrity', 'Purpose'],
-          links: []
-        },
-        {
-          id: 'principle-time',
-          label: 'Time Value',
-          sub: 'Respect',
-          icon: '⏳',
-          offsetDeg: -8,
-          badge: 'PRINCIPLE 2 • RESPECT & COMMITMENT',
-          title: 'Time is Valuable',
-          subtitle: 'Punctuality, Preparedness & Respect',
-          body:
-            'I respect my own time and, more importantly, other people\'s time. I believe time is one of our most valuable resources, so I aim to be punctual, prepared, responsive, and mindful of deadlines.',
-          bullets: [],
-          tags: ['Respect', 'Punctuality', 'Responsiveness', 'Deadlines'],
-          links: []
-        },
-        {
-          id: 'principle-improve',
-          label: 'Learn, Fix',
-          sub: 'Improve',
-          icon: '⚡',
-          offsetDeg: 8,
-          badge: 'PRINCIPLE 3 • ITERATION & EXCELLENCE',
-          title: 'Learn, Fix, Improve',
-          subtitle: 'Fast Action & Continuous Improvement',
-          body:
-            'I believe in thinking quickly, acting quickly, and implementing solutions without unnecessary delays. I would rather iterate, identify issues, fix them, and improve continuously than wait for perfection. However, every iteration must be tested and validated.',
-          bullets: [],
-          tags: ['Fast Iteration', 'Continuous Improvement', 'Testing & QA', 'Bias for Action'],
-          links: []
-        },
-        {
-          id: 'principle-help',
-          label: 'Be There',
-          sub: 'For Others',
-          icon: '🤝',
-          offsetDeg: 24,
-          badge: 'PRINCIPLE 4 • EMPATHY & SUPPORT',
-          title: 'Be There for Others',
-          subtitle: 'Approachable Support & Collective Growth',
-          body:
-            'I believe in being approachable and willing to help whenever I can. If someone needs support and I have the capacity to contribute, I will do my best to make myself available. I believe we grow faster when we help one another.',
-          bullets: [],
-          tags: ['Mentorship', 'Approachability', 'Collaboration', 'Community'],
-          links: []
-        }
-      ]
-    }
-  ];
+  let CENTER_DATA = null;
+  let CATEGORIES = [];
 
   // DOM
   const stage = document.getElementById('stage');
@@ -461,7 +132,7 @@
       lineEls.push({ el: line1, fromId: 'center', toId: cat.id });
 
       // Category Button
-      const catBtn = createNodeButton(cat.id, cat.label, cat.sub, cat.icon, cat.color, pos1.x, pos1.y, true);
+      const catBtn = createNodeButton(cat, cat.color, pos1.x, pos1.y, true);
       nodesFrag.appendChild(catBtn);
       allNodes.set(cat.id, {
         id: cat.id,
@@ -488,7 +159,7 @@
         linesSvg.appendChild(line2);
         lineEls.push({ el: line2, fromId: cat.id, toId: child.id });
 
-        const childBtn = createNodeButton(child.id, child.label, child.sub, child.icon, cat.color, pos2.x, pos2.y, false);
+        const childBtn = createNodeButton(child, cat.color, pos2.x, pos2.y, false);
         nodesFrag.appendChild(childBtn);
         allNodes.set(child.id, {
           id: child.id,
@@ -505,26 +176,41 @@
     nodesLayer.appendChild(nodesFrag);
   }
 
-  function createNodeButton(id, label, sub, icon, color, x, y, isCategory) {
+  function createNodeButton(nodeData, color, x, y, isCategory) {
+    const { id, label, sub, icon, logo, shape } = nodeData;
     const btn = document.createElement('button');
     btn.type = 'button';
-    btn.className = `constellation-node ${isCategory ? 'is-category' : 'is-subnode'}`;
+    btn.className = `constellation-node ${isCategory ? 'is-category' : 'is-subnode'}${shape === 'ellipse' ? ' is-ellipse' : ''}${logo ? ' has-logo' : ''}`;
     btn.style.left = `${x}px`;
     btn.style.top = `${y}px`;
     btn.style.setProperty('--node-color', color);
     btn.setAttribute('aria-label', `${label}${sub ? ` (${sub})` : ''}`);
 
-    if (icon) {
-      const iconSpan = document.createElement('span');
-      iconSpan.className = 'node-icon';
-      iconSpan.textContent = icon;
-      btn.appendChild(iconSpan);
-    }
+    if (logo) {
+      const img = document.createElement('img');
+      img.className = 'node-logo';
+      img.src = logo;
+      img.alt = '';
+      img.draggable = false;
+      img.addEventListener('load', () => {
+        if (img.naturalHeight > 0 && img.naturalWidth / img.naturalHeight > 1.8) {
+          btn.classList.add('is-ellipse');
+        }
+      });
+      btn.appendChild(img);
+    } else {
+      if (icon) {
+        const iconSpan = document.createElement('span');
+        iconSpan.className = 'node-icon';
+        iconSpan.textContent = icon;
+        btn.appendChild(iconSpan);
+      }
 
-    const titleSpan = document.createElement('span');
-    titleSpan.className = 'node-title';
-    titleSpan.textContent = label;
-    btn.appendChild(titleSpan);
+      const titleSpan = document.createElement('span');
+      titleSpan.className = 'node-title';
+      titleSpan.textContent = label;
+      btn.appendChild(titleSpan);
+    }
 
     if (sub) {
       const subSpan = document.createElement('span');
@@ -679,7 +365,25 @@
     window.addEventListener('resize', updateCamera);
   }
 
-  function init() {
+  async function init() {
+    try {
+      const res = await fetch('content.json', { cache: 'no-cache' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const payload = await res.json();
+      CENTER_DATA = payload.center;
+      CATEGORIES = payload.categories || [];
+    } catch (err) {
+      console.error('Failed to load content.json:', err);
+      return;
+    }
+
+    const nameEl = centerNode.querySelector('.center-label strong');
+    const roleEl = centerNode.querySelector('.center-label span');
+    if (nameEl && CENTER_DATA.title) nameEl.textContent = CENTER_DATA.title;
+    if (roleEl && CENTER_DATA.subtitle) {
+      roleEl.textContent = CENTER_DATA.subtitle.split('–')[0].trim();
+    }
+
     buildConstellation();
     setupEvents();
     updateCamera();
