@@ -31,6 +31,7 @@
     {
       id: 'workplace',
       label: 'Workplace',
+      icon: '💼',
       sub: '4 Companies',
       angleDeg: -32,
       color: '#3b82f6',
@@ -53,6 +54,7 @@
         {
           id: 'mindvalley',
           label: 'Mindvalley',
+          icon: '🎓',
           sub: '2023–2026',
           offsetDeg: -26,
           badge: 'WORKPLACE • APR 2023 – DEC 2026',
@@ -74,6 +76,7 @@
         {
           id: 'jiwa',
           label: 'Janji Jiwa',
+          icon: '☕',
           sub: '2022–2023',
           offsetDeg: -6,
           badge: 'WORKPLACE • MAY 2022 – MAY 2023',
@@ -92,6 +95,7 @@
         {
           id: 'treasure-data',
           label: 'Treasure Data',
+          icon: '💎',
           sub: '2021–2022',
           offsetDeg: 14,
           badge: 'WORKPLACE • APR 2021 – OCT 2022',
@@ -109,6 +113,7 @@
         {
           id: 'dentsu',
           label: 'Dentsu / iProspect',
+          icon: '🏢',
           sub: '2017–2020',
           offsetDeg: 34,
           badge: 'WORKPLACE • OCT 2017 – MAY 2020',
@@ -129,6 +134,7 @@
     {
       id: 'skills',
       label: 'Skills',
+      icon: '🛠️',
       sub: '5 Core Areas',
       angleDeg: 88,
       color: '#a855f7',
@@ -151,6 +157,7 @@
         {
           id: 'skills-analytics',
           label: 'Analytics & BI',
+          icon: '📊',
           sub: 'SQL • BQ',
           offsetDeg: -36,
           badge: 'SKILLS • ANALYTICS & REPORTING',
@@ -169,6 +176,7 @@
         {
           id: 'skills-marketing',
           label: 'Marketing & Product',
+          icon: '🎯',
           sub: 'GA4 • QA',
           offsetDeg: -18,
           badge: 'SKILLS • MARKETING & PRODUCT ANALYTICS',
@@ -187,6 +195,7 @@
         {
           id: 'skills-cdp',
           label: 'Data & CDP',
+          icon: '🔄',
           sub: 'GTM • C360',
           offsetDeg: 0,
           badge: 'SKILLS • DATA COLLECTION & CUSTOMER DATA',
@@ -205,6 +214,7 @@
         {
           id: 'skills-governance',
           label: 'Governance',
+          icon: '🛡️',
           sub: 'GDPR • Docs',
           offsetDeg: 18,
           badge: 'SKILLS • GOVERNANCE & ENABLEMENT',
@@ -223,6 +233,7 @@
         {
           id: 'skills-ai',
           label: 'AI & Code',
+          icon: '🤖',
           sub: 'Python • MCP',
           offsetDeg: 36,
           badge: 'SKILLS • SUPPORTING & AI WORKFLOWS',
@@ -241,79 +252,84 @@
       ]
     },
     {
-      id: 'values',
-      label: 'Values',
-      sub: '4 Principles',
+      id: 'principles',
+      label: 'Principles',
+      icon: '🧭',
+      sub: '4 Beliefs',
       angleDeg: -165,
       color: '#f59e0b',
-      badge: 'VALUES • HOW I LIVE & WORK',
-      title: 'Core Values',
+      badge: 'PRINCIPLES • HOW I LIVE & WORK',
+      title: 'Core Principles',
       subtitle: 'What Grounds My Character & Work',
       body:
-        'Strong execution starts with strong character — staying helpful, iterating fast, building honest trust, and keeping faith at the center.',
+        'Strong execution starts with strong character — keeping faith at the center, valuing everyone’s time, learning fast through iteration, and always being there to help.',
       bullets: [
-        'Help When I Can — show up for teammates and share knowledge freely',
-        'Fast Iteration — ship, measure, learn, and keep improving',
-        'Honesty Is a Safe Place — candid, respectful truth builds real trust',
-        'God Above My Work — faith anchors my integrity, humility, and purpose'
+        'God is My Priority — trust, integrity, and humility in all things',
+        'Time is Valuable — punctuality, responsiveness, and respect for deadlines',
+        'Learn, Fix, Improve — fast validated iterations over waiting for perfection',
+        'Be There for Others — approachable support because we grow faster together'
       ],
-      tags: ['Generosity', 'Fast Iteration', 'Psychological Safety', 'Faith'],
+      tags: ['Faith', 'Respect', 'Iteration', 'Helpfulness'],
       links: [],
       children: [
         {
-          id: 'val-help',
-          label: 'Help When',
-          sub: 'I Can',
+          id: 'principle-god',
+          label: 'God Priority',
+          sub: 'Faith First',
+          icon: '✝️',
           offsetDeg: -24,
-          badge: 'VALUE • HELP WHEN I CAN',
-          title: 'Help When I Can',
-          subtitle: 'Generous Collaboration',
+          badge: 'PRINCIPLE 1 • FAITH & INTEGRITY',
+          title: 'God is My Priority',
+          subtitle: 'Trust, Humility & Purpose',
           body:
-            'Teams move faster when people lift each other up. Whether it’s unblocking a teammate’s SQL query, mentoring on analytics, or documenting a tricky setup, I’m always glad to step in and help.',
+            'I bring my faith into every aspect of my life, including my work. I recognise that I am far from perfect and only human, but I trust that God is greater than my limitations. I strive to work with integrity, humility, and purpose.',
           bullets: [],
-          tags: ['Teamwork', 'Mentorship', 'Generosity'],
+          tags: ['Faith', 'Humility', 'Integrity', 'Purpose'],
           links: []
         },
         {
-          id: 'val-iteration',
-          label: 'Fast',
-          sub: 'Iteration',
+          id: 'principle-time',
+          label: 'Time Value',
+          sub: 'Respect',
+          icon: '⏳',
           offsetDeg: -8,
-          badge: 'VALUE • FAST ITERATION',
-          title: 'Fast Iteration',
-          subtitle: 'Ship, Learn & Refine',
+          badge: 'PRINCIPLE 2 • RESPECT & COMMITMENT',
+          title: 'Time is Valuable',
+          subtitle: 'Punctuality, Preparedness & Respect',
           body:
-            'Progress beats perfection. I prefer shipping small, testable improvements quickly, measuring real-world impact, and iterating rapidly based on clear feedback and data.',
+            'I respect my own time and, more importantly, other people\'s time. I believe time is one of our most valuable resources, so I aim to be punctual, prepared, responsive, and mindful of deadlines.',
           bullets: [],
-          tags: ['Bias for Action', 'Continuous Improvement', 'Agility'],
+          tags: ['Respect', 'Punctuality', 'Responsiveness', 'Deadlines'],
           links: []
         },
         {
-          id: 'val-honesty',
-          label: 'Honesty Is',
-          sub: 'Safe Place',
+          id: 'principle-improve',
+          label: 'Learn, Fix',
+          sub: 'Improve',
+          icon: '⚡',
           offsetDeg: 8,
-          badge: 'VALUE • HONESTY IS A SAFE PLACE',
-          title: 'Honesty Is a Safe Place',
-          subtitle: 'Trust Through Transparency',
+          badge: 'PRINCIPLE 3 • ITERATION & EXCELLENCE',
+          title: 'Learn, Fix, Improve',
+          subtitle: 'Fast Action & Continuous Improvement',
           body:
-            'Great teams thrive when people can speak openly without fear. Being honest about data gaps, mistakes, or trade-offs creates a safe environment where we solve real problems together.',
+            'I believe in thinking quickly, acting quickly, and implementing solutions without unnecessary delays. I would rather iterate, identify issues, fix them, and improve continuously than wait for perfection. However, every iteration must be tested and validated.',
           bullets: [],
-          tags: ['Candor', 'Trust', 'Psychological Safety'],
+          tags: ['Fast Iteration', 'Continuous Improvement', 'Testing & QA', 'Bias for Action'],
           links: []
         },
         {
-          id: 'val-god',
-          label: 'God Above',
-          sub: 'My Work',
+          id: 'principle-help',
+          label: 'Be There',
+          sub: 'For Others',
+          icon: '🤝',
           offsetDeg: 24,
-          badge: 'VALUE • GOD ABOVE MY WORK',
-          title: 'God Above My Work',
-          subtitle: 'Faith, Integrity & Purpose',
+          badge: 'PRINCIPLE 4 • EMPATHY & SUPPORT',
+          title: 'Be There for Others',
+          subtitle: 'Approachable Support & Collective Growth',
           body:
-            'My faith comes first — it keeps me grounded in humility, gratitude, and integrity. Doing excellent work matters, and keeping God above my work gives me peace and purpose beyond any title.',
+            'I believe in being approachable and willing to help whenever I can. If someone needs support and I have the capacity to contribute, I will do my best to make myself available. I believe we grow faster when we help one another.',
           bullets: [],
-          tags: ['Faith', 'Integrity', 'Purpose'],
+          tags: ['Mentorship', 'Approachability', 'Collaboration', 'Community'],
           links: []
         }
       ]
@@ -445,7 +461,7 @@
       lineEls.push({ el: line1, fromId: 'center', toId: cat.id });
 
       // Category Button
-      const catBtn = createNodeButton(cat.id, cat.label, cat.sub, cat.color, pos1.x, pos1.y, true);
+      const catBtn = createNodeButton(cat.id, cat.label, cat.sub, cat.icon, cat.color, pos1.x, pos1.y, true);
       nodesFrag.appendChild(catBtn);
       allNodes.set(cat.id, {
         id: cat.id,
@@ -472,7 +488,7 @@
         linesSvg.appendChild(line2);
         lineEls.push({ el: line2, fromId: cat.id, toId: child.id });
 
-        const childBtn = createNodeButton(child.id, child.label, child.sub, cat.color, pos2.x, pos2.y, false);
+        const childBtn = createNodeButton(child.id, child.label, child.sub, child.icon, cat.color, pos2.x, pos2.y, false);
         nodesFrag.appendChild(childBtn);
         allNodes.set(child.id, {
           id: child.id,
@@ -489,7 +505,7 @@
     nodesLayer.appendChild(nodesFrag);
   }
 
-  function createNodeButton(id, label, sub, color, x, y, isCategory) {
+  function createNodeButton(id, label, sub, icon, color, x, y, isCategory) {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = `constellation-node ${isCategory ? 'is-category' : 'is-subnode'}`;
@@ -498,7 +514,15 @@
     btn.style.setProperty('--node-color', color);
     btn.setAttribute('aria-label', `${label}${sub ? ` (${sub})` : ''}`);
 
+    if (icon) {
+      const iconSpan = document.createElement('span');
+      iconSpan.className = 'node-icon';
+      iconSpan.textContent = icon;
+      btn.appendChild(iconSpan);
+    }
+
     const titleSpan = document.createElement('span');
+    titleSpan.className = 'node-title';
     titleSpan.textContent = label;
     btn.appendChild(titleSpan);
 
