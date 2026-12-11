@@ -98,7 +98,7 @@
           ],
           "links": [
             {
-              "label": "Cooking in Mindvaley ↗",
+              "label": "What's Cooking in Mindvaley ↗",
               "href": "https://billysean.github.io/bsean-mv",
               "external": false,
               "primary": true
@@ -127,7 +127,14 @@
             "RabbitMQ",
             "Tracking Plans"
           ],
-          "links": []
+          "links": [
+            {
+              "label": "a Sip of Coffee ↗",
+              "href": "https://billysean.github.io/bsean-janjijiwa",
+              "primary": false,
+              "external": true
+            }
+          ]
         },
         {
           "id": "treasure-data",
