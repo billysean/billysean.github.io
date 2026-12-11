@@ -130,9 +130,9 @@
           "links": [
             {
               "label": "a Sip of Coffee ↗",
-              "href": "https://billysean.github.io/bsean-janjijiwa",
-              "primary": false,
-              "external": true
+              "href": "https://billysean.github.io/bsean-jj",
+              "primary": true,
+              "external": false
             }
           ]
         },
