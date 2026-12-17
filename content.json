@@ -6,18 +6,19 @@
     "color": "#8b5cf6",
     "badge": "PROFILE",
     "title": "Billy Sean TJ",
-    "subtitle": "Senior Data Analyst – Marketing & Growth Analytics",
-    "body": "Marketing and growth data analyst with 8 years of experience turning large-scale customer and behavioural data into decisions. I build KPI frameworks, dashboards and QA processes on SQL and BigQuery, trace metric changes back to their root causes, and use AI-assisted workflows to speed up analysis and QA.",
+    "subtitle": "Senior Data, Analytics & Governance Specialist",
+    "body": "Senior Data, Analytics, and Governance Specialist with 8+ years of experience designing scalable customer data architectures, server-side measurement pipelines, and privacy-compliant data workflows. A software engineer by training, I bridge Legal, Marketing, Engineering, and Data teams—having scaled consent enforcement from 0% to 100%, mitigated ~USD 2M in legal exposure, and built AI-powered QA workflows that cut deployment cycles by 80%.",
     "bullets": [
       "Location: Subang Jaya, Malaysia",
       "Education: Bachelor of Computer Science — BINUS International, BINUS University (2017)",
       "Certification: Google Analytics Certification"
     ],
     "tags": [
-      "8 Years Experience",
-      "SQL & BigQuery",
-      "GA4 & GTM",
+      "8+ Years Experience",
+      "BigQuery & SQL",
+      "GDPR & CCPA",
       "Customer 360",
+      "Google Meridian MMM",
       "AI & MCP"
     ],
     "links": [
@@ -29,7 +30,7 @@
       },
       {
         "label": "LinkedIn ↗",
-        "href": "https://linkedin.com/in/billy-sean-tj-718363121",
+        "href": "https://linkedin.com/in/billy-sean-tj",
         "external": true
       },
       {
@@ -81,19 +82,20 @@
           "badge": "WORKPLACE • APR 2023 – DEC 2026",
           "title": "Mindvalley",
           "subtitle": "Senior Marketing Data & AI Operations • Remote",
-          "body": "Rebuilt conversion tracking, Customer 360, GDPR/CCPA governance, and AI-powered QA automation across Marketing, Advertising, Engineering, and Data teams.",
+          "body": "Architected server-side measurement, enterprise consent & Customer 360, AI & pipeline governance, Google Meridian MMM, and AI-powered QA automation across Legal, Marketing, Engineering, and Data teams.",
           "bullets": [
-            "Rebuilt conversion tracking contributing to ~20% ROAS growth and 100% consent-signal reliability.",
-            "Reduced tracked event volume by 40% (125M to 75M events/month) by fixing taxonomy at the source.",
-            "Built Customer 360 & consent management from zero to full coverage.",
-            "Developed AI-powered workflows & custom MCP servers, cutting QA & deploy time by ~80%."
+            "Designed custom server-side tracking across GTM, GA4, Segment, and BigQuery (~20% ROAS growth).",
+            "Scaled user consent enforcement & Customer 360 from 0% to 100% coverage; raised Braze consent alignment from 60% to 80%.",
+            "Governed internal, third-party & AI training data pipelines under GDPR/CCPA, avoiding ~USD 2M in potential legal exposure.",
+            "Built custom MCP servers, a web event-validation plugin & AI QA workflows (-80% deploy time; -40% event volume; -50% Jira turnaround).",
+            "Co-led Google Meridian MMM (Dec 2025 – Feb 2026), delivering a 12% realized MER improvement."
           ],
           "tags": [
             "BigQuery",
-            "GA4",
             "GTM Server-Side",
-            "Segment",
             "Customer 360",
+            "GDPR / CCPA",
+            "Google Meridian MMM",
             "Custom MCP Servers"
           ],
           "links": [
@@ -114,11 +116,11 @@
           "badge": "WORKPLACE • MAY 2022 – MAY 2023",
           "title": "Jiwa Group (Janji Jiwa)",
           "subtitle": "Senior Backend Developer • Indonesia (Hybrid)",
-          "body": "Bridged mobile product analytics and backend engineering for consumer F&B applications.",
+          "body": "Architected scalable backend microservices and behavioral data collection powering mobile product R&D and marketing analytics.",
           "bullets": [
-            "Implemented GA4 and Firebase Analytics for consumer mobile apps, capturing customer journeys.",
-            "Wrote analytics implementation guides and integrated tracking with the app team.",
-            "Trained teams on campaign analytics and built backend microservices with NestJS and RabbitMQ."
+            "Architected and deployed scalable NestJS and RabbitMQ microservices supporting high-volume mobile transactions.",
+            "Designed structured data collection capturing customer coffee preferences that directly informed new product variant launches.",
+            "Implemented GA4 and Firebase Analytics across consumer mobile apps, authoring tracking specs and training marketing teams."
           ],
           "tags": [
             "GA4",
