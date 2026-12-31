@@ -5,21 +5,21 @@
     "y": 0,
     "color": "#8b5cf6",
     "badge": "PROFILE",
-    "title": "Billy Sean TJ",
-    "subtitle": "Senior Data, Analytics & Governance Specialist",
-    "body": "Senior Data, Analytics, and Governance Specialist with 8+ years of experience designing scalable customer data architectures, server-side measurement pipelines, and privacy-compliant data workflows. A software engineer by training, I bridge Legal, Marketing, Engineering, and Data teams—having scaled consent enforcement from 0% to 100%, mitigated ~USD 2M in legal exposure, and built AI-powered QA workflows that cut deployment cycles by 80%.",
+    "title": "Billy Sean Tjipta Joewana",
+    "subtitle": "AI Implementation & Technical Delivery Lead",
+    "body": "Technical delivery leader with 8+ years of experience shipping enterprise data and SaaS rollouts, specializing in production AI, Generative AI, and Model Context Protocol (MCP) implementations. Combines hands-on Solutions Architecture fluency with consultative, Agile project leadership—accelerating release cycles by ~80% and delivering measurable ROI across APAC.",
     "bullets": [
-      "Location: Subang Jaya, Malaysia",
-      "Education: Bachelor of Computer Science — BINUS International, BINUS University (2017)",
-      "Certification: Google Analytics Certification"
+      "Location: Kuala Lumpur, Malaysia (APAC, UTC+8)",
+      "Education: Bachelor of Computer Science — BINUS International University",
+      "Recognition: Guest Speaker, Google Indonesia (2019) | Best Analytics & Most On Time Awards (2018)"
     ],
     "tags": [
       "8+ Years Experience",
-      "BigQuery & SQL",
-      "GDPR & CCPA",
+      "AI & MCP Tooling",
+      "Enterprise Rollouts",
       "Customer 360",
-      "Google Meridian MMM",
-      "AI & MCP"
+      "GDPR & CCPA",
+      "TypeScript & Python"
     ],
     "links": [
       {
@@ -82,21 +82,20 @@
           "badge": "WORKPLACE • APR 2023 – DEC 2026",
           "title": "Mindvalley",
           "subtitle": "Senior Marketing Data & AI Operations • Remote",
-          "body": "Architected server-side measurement, enterprise consent & Customer 360, AI & pipeline governance, Google Meridian MMM, and AI-powered QA automation across Legal, Marketing, Engineering, and Data teams.",
+          "body": "Designed AI-driven QA & MCP tooling, led the enterprise-wide data governance & consent rollout, and streamlined production event pipelines across the Customer 360 ecosystem.",
           "bullets": [
-            "Designed custom server-side tracking across GTM, GA4, Segment, and BigQuery (~20% ROAS growth).",
-            "Scaled user consent enforcement & Customer 360 from 0% to 100% coverage; raised Braze consent alignment from 60% to 80%.",
-            "Governed internal, third-party & AI training data pipelines under GDPR/CCPA, avoiding ~USD 2M in potential legal exposure.",
-            "Built custom MCP servers, a web event-validation plugin & AI QA workflows (-80% deploy time; -40% event volume; -50% Jira turnaround).",
-            "Co-led Google Meridian MMM (Dec 2025 – Feb 2026), delivering a 12% realized MER improvement."
+            "Designed and deployed AI-driven data validation workflows and custom MCP QA tooling, cutting QA and release cycle times by ~80%.",
+            "Led the 2025 enterprise-wide data governance and consent architecture rollout (GDPR/CCPA aligned) to 100% production coverage.",
+            "Streamlined production event pipelines to reduce monthly event volume by 40% (125M to 75M events) while maintaining 100% signal reliability.",
+            "Built automated CRM-to-pipeline sync workflows lifting Braze alignment by 20 percentage points (to 80%+), and standardized taxonomies cutting Jira turnaround by ~50%."
           ],
           "tags": [
-            "BigQuery",
-            "GTM Server-Side",
+            "AI & MCP Tooling",
             "Customer 360",
             "GDPR / CCPA",
-            "Google Meridian MMM",
-            "Custom MCP Servers"
+            "Braze",
+            "DataOps",
+            "Event Taxonomy"
           ],
           "links": [
             {
